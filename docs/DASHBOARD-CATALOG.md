@@ -87,10 +87,10 @@ https://raw.githubusercontent.com/VibhuviOiO/openldap-exporter/main/dashboards/s
 That path only works once `dashboards/screenshots/` is committed and pushed to
 `main`.
 
-## After publishing
+## Published
 
-Put the resulting URL in `README.md` and `docs/PROMETHEUS.md`:
+Live at **https://grafana.com/grafana/dashboards/25840-openldap/** (ID `25840`), and linked from
+`README.md` and `docs/PROMETHEUS.md`. The listing uses the `__inputs` catalog export
+(`dashboards/openldap-catalog.json`), so an importer is asked which Prometheus datasource to use.
 
-```
-https://grafana.com/grafana/dashboards/<id>-openldap/
-```
+A later revision is submitted from the same dashboard page (**Submit**) and keeps this ID and URL.

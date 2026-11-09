@@ -20,6 +20,9 @@ rule_files:
 
 That's the whole integration for a single estate. Everything below is for the cases that need more.
 
+The matching dashboard is [`dashboards/openldap.json`](../dashboards/openldap.json), also published to
+the Grafana community catalog as [OpenLDAP (ID 25840)](https://grafana.com/grafana/dashboards/25840-openldap/).
+
 ## Why `scrape_timeout` (Prometheus) must exceed `scrape_timeout` (exporter config)
 
 The exporter's own `scrape_timeout` (in `openldap-exporter.yml`) bounds how long it waits on

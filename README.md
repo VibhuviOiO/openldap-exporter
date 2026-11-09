@@ -180,6 +180,9 @@ its authors) has actually seen, including:
 **Docs:** [vibhuvioio.com — Prometheus Exporter](https://vibhuvioio.com/openldap-docker/observability/prometheus-exporter/)
 and [Grafana Dashboard](https://vibhuvioio.com/openldap-docker/observability/grafana-dashboard/).
 
+**Community catalog:** [OpenLDAP (ID 25840)](https://grafana.com/grafana/dashboards/25840-openldap/) —
+the same dashboard, exported with a datasource picker so the import asks which Prometheus to use.
+
 [`dashboards/openldap.json`](dashboards/openldap.json) — import directly into Grafana (Dashboards →
 Import → Upload). Five rows: Overview, a per-cluster section that repeats for every `cluster` label,
 Replication, cn=Monitor, Capacity — with `$group`/`$target`/`$cluster` template variables and a
